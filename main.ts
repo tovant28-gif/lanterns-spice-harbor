@@ -11,6 +11,10 @@
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+//
+// This entry is Lanterns of the Spice Harbor: an original card duel against the
+// Harbor Warden, built after the bounty opened. The hand-in below is unchanged
+// in behaviour — copy game/ and screenshots/, then write the dossier.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
